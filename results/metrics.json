@@ -1,0 +1,26 @@
+{
+  "results": {
+    "RandomForest": {
+      "accuracy": 0.9955,
+      "precision_macro": 0.9957,
+      "recall_macro": 0.9955,
+      "f1_macro": 0.9955
+    },
+    "GradientBoosting": {
+      "accuracy": 0.9886,
+      "precision_macro": 0.9896,
+      "recall_macro": 0.9886,
+      "f1_macro": 0.9887
+    },
+    "VotingEnsemble": {
+      "accuracy": 0.9909,
+      "precision_macro": 0.9915,
+      "recall_macro": 0.9909,
+      "f1_macro": 0.9909
+    }
+  },
+  "best_model": "RandomForest",
+  "test_size": 440,
+  "train_size": 1760,
+  "num_classes": 22
+}
