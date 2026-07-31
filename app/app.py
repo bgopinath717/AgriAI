@@ -18,10 +18,20 @@ import pandas as pd
 import shap
 import streamlit as st
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(BASE_DIR, "src"))
-from poultry_module import assess_poultry_ml          # noqa: E402
-from fisheries_module import assess_water_quality_ml   # noqa: E402
+APP_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(APP_DIR)
+SRC_DIR = os.path.join(BASE_DIR, "src")
+
+for path in [SRC_DIR, BASE_DIR, APP_DIR]:
+    if path not in sys.path:
+        sys.path.insert(0, path)
+
+try:
+    from poultry_module import assess_poultry_ml
+    from fisheries_module import assess_water_quality_ml
+except ImportError:
+    from src.poultry_module import assess_poultry_ml
+    from src.fisheries_module import assess_water_quality_ml
 
 MODEL_DIR = os.path.join(BASE_DIR, "models")
 RESULTS_DIR = os.path.join(BASE_DIR, "results")
