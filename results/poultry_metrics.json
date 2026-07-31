@@ -1,0 +1,26 @@
+{
+  "results": {
+    "RandomForest": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    },
+    "GradientBoosting": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    },
+    "VotingEnsemble": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    }
+  },
+  "best_model": "RandomForest",
+  "test_size": 360,
+  "train_size": 1440,
+  "num_classes": 5
+}

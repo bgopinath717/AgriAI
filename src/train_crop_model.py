@@ -22,7 +22,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import seaborn as sns
+import seaborn as sns  # type: ignore[import-untyped]
 import shap
 from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier, VotingClassifier
 from sklearn.metrics import (
@@ -162,7 +162,7 @@ def main():
 
     with open(os.path.join(RESULTS_DIR, "metrics.json"), "w") as f:
         json.dump({"results": results, "best_model": best_name, "test_size": len(y_test),
-                    "train_size": len(y_train), "num_classes": int(len(le.classes_))}, f, indent=2)
+                    "train_size": len(y_train), "num_classes": len(le.classes_)}, f, indent=2)
 
     print("\nDONE. Models saved to /models, metrics/plots saved to /results.")
     print(json.dumps(results, indent=2))

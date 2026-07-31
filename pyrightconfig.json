@@ -1,0 +1,13 @@
+{
+  "pythonPath": "c:/Users/ACER/OneDrive/Desktop/AgriAI/AgriAI/venv/Scripts/python.exe",
+  "venvPath": "c:/Users/ACER/OneDrive/Desktop/AgriAI/AgriAI",
+  "venv": "venv",
+  "extraPaths": [
+    "c:/Users/ACER/OneDrive/Desktop/AgriAI/AgriAI/venv/Lib/site-packages",
+    "c:/Users/ACER/OneDrive/Desktop/AgriAI/AgriAI/src",
+    "./AgriAI/venv/Lib/site-packages",
+    "./AgriAI/src",
+    "./venv/Lib/site-packages",
+    "./src"
+  ]
+}
